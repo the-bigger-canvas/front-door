@@ -1,0 +1,13 @@
+# Hosting log: thebiggercanvas.com
+
+Every time something goes up or comes down on thebiggercanvas.com or www.thebiggercanvas.com, it gets a row here. Same format as the Technically Enabled log for te and tmp.
+
+| Date | Address | What changed | How | How to undo |
+|---|---|---|---|---|
+| 2026-12-18, 10:31 PM | thebiggercanvas.com | Backup saved of the live Mally's Home Solutions page. Nothing taken down. | Copied exactly as Netlify serves it (site `gleeful-manatee-e5ff36`): one file, 11,458,011 bytes, SHA-256 `73991db7062647cd7c90e1cc6f5346b3c701b96553a4906f871bde6201be88fb`. Kept in this repo at `archive/mallys-home-solutions-2026-12-18/index.html`, on the Mac in Downloads, and in the chat. DNS written down in `log/dns-before-2026-12-18.md`. | Nothing to undo. The page is still live on Netlify. |
+
+## Plan (Dec 18, 11:05 PM)
+- thebiggercanvas.com moves off Netlify to GitHub Pages, published from this repo. A holding page goes up first.
+- Then it becomes the public front page: what The Bigger Canvas is, public stats, and the three legs (Malachi, Technically Enabled, AfterHours Academy), each routing to its own place.
+- Private apps sit on their own addresses behind sign-in. FOCUS moves from focus.malachicollins.org to focus.thebiggercanvas.com and stays on AWS.
+- Rule: codify the HTML. Every live page comes from code in a repo. No more hand uploads.
