@@ -24,5 +24,7 @@ Every live page comes from code in a repo. No more hand uploads. Every swap gets
 - **Dec 18, 2026, 10:31 PM:** backed up the live Mally's page from Netlify (11,458,011 bytes, SHA-256 `73991db7062647cd7c90e1cc6f5346b3c701b96553a4906f871bde6201be88fb`) and wrote down the DNS.
 - **Dec 18, 2026, 11:05 PM:** made this repo and the holding page. Checked it at the test address: the page loads, and `archive/`, `log/` and this README are not published.
 - **Dec 18, 2026, 11:10 PM:** set GitHub Pages' custom domain to thebiggercanvas.com (`CNAME` file). Started the org's domain check on GitHub.
-- **Waiting on Malachi:** the DNS switch. Delete A `@` `75.2.60.5`. Add four A records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`. Change CNAME `www` to `the-bigger-canvas.github.io`. Add TXT `_github-pages-challenge-the-bigger-canvas` with value `7fd9f0401a088a26790aeaa2851201`.
-- **After that:** turn on Enforce HTTPS, delete the Netlify site `gleeful-manatee-e5ff36` after Malachi's OK, and log the swap.
+- **Dec 18, 2026, 11:11 PM:** Malachi switched DNS to GitHub: four A records for `@` (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`), CNAME `www` to `the-bigger-canvas.github.io`, and TXT `_github-pages-challenge-the-bigger-canvas`. Checked on Google and Cloudflare DNS. Email, lead, te, tmp and kagglehackathon were left untouched.
+- **Dec 18, 2026, 11:14 PM:** the-bigger-canvas org verified thebiggercanvas.com on GitHub.
+- **Dec 18, 2026, 11:25 PM:** deleted the old Netlify app `gleeful-manatee-e5ff36`, owned by the Netlify login for mallyspropertymanagement@gmail.com, with Malachi's OK. It had no form submissions.
+- **Still open:** GitHub's HTTPS certificate. Turn on Enforce HTTPS once it's issued.
