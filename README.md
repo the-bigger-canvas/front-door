@@ -27,4 +27,5 @@ Every live page comes from code in a repo. No more hand uploads. Every swap gets
 - **Dec 18, 2026, 11:11 PM:** Malachi switched DNS to GitHub: four A records for `@` (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`), CNAME `www` to `the-bigger-canvas.github.io`, and TXT `_github-pages-challenge-the-bigger-canvas`. Checked on Google and Cloudflare DNS. Email, lead, te, tmp and kagglehackathon were left untouched.
 - **Dec 18, 2026, 11:14 PM:** the-bigger-canvas org verified thebiggercanvas.com on GitHub.
 - **Dec 18, 2026, 11:25 PM:** deleted the old Netlify app `gleeful-manatee-e5ff36`, owned by the Netlify login for mallyspropertymanagement@gmail.com, with Malachi's OK. It had no form submissions.
-- **Still open:** GitHub's HTTPS certificate. Turn on Enforce HTTPS once it's issued.
+- **Dec 18, 2026, 11:35 PM:** logged the night's work in FOCUS (the Hosting record, the front door record and the systems record), in the Dec 18 AI log (version 3, Sort › AI Log), and in Job history.
+- **Still open:** GitHub's HTTPS certificate. Turn on Enforce HTTPS once it's issued. After that comes the design interview for the real front page (Dec 19).
