@@ -1,6 +1,6 @@
 # Hosting log: thebiggercanvas.com
 
-Every time something goes up or comes down on thebiggercanvas.com or www.thebiggercanvas.com, it gets a row here. Same format as the Technically Enabled log for te and tmp.
+Every time something goes up or comes down on thebiggercanvas.com, www, or one of its non-Technically-Enabled subdomains (like focus), it gets a row here. Same format as the Technically Enabled log for te and tmp.
 
 | Date | Address | What changed | How | How to undo |
 |---|---|---|---|---|
