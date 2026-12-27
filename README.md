@@ -60,3 +60,10 @@ Every live page comes from code in a repo. No hand uploads. Every swap gets a ro
   GitHub still has no HTTPS certificate for thebiggercanvas.com (the open item since Dec 18, when GitHub's DNS check still
   saw the old Netlify address). Fix: Settings › Pages › Custom domain › Remove, then add `thebiggercanvas.com` again and
   Save, wait for the certificate, then tick Enforce HTTPS.
+- **6:32 PM:** Malachi chose to have his Mac fix the certificate.
+- **6:33 PM:** from Malachi's Mac: removed the custom domain and added `thebiggercanvas.com` back, so GitHub tried the
+  certificate again. DNS checked again: correct.
+- **6:35 PM:** GitHub issued the certificate (Let's Encrypt, covers thebiggercanvas.com and www, valid to March 27, 2027,
+  renews on its own). Enforce HTTPS turned on. A strict certificate check passed, http and www forward to
+  https://thebiggercanvas.com, and the page loaded in Chrome with no warning.
+- **6:40 PM:** build log saved in Drive (Sort › Mally's Ventures). Phone screenshot (390 px wide) taken.
