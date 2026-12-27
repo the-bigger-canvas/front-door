@@ -54,3 +54,9 @@ Every live page comes from code in a repo. No hand uploads. Every swap gets a ro
 ### Dec 27, 2026 (Coming soon page, as code)
 - **3:45 PM ET:** saved the live holding page as the branch `backup/holding-page-2026-12-27` (4dd30bc) and in `archive/holding-page-2026-12-18/`.
 - **3:58 PM:** built the Astro project for the Coming soon page from the approved design. Type check: 0 errors. Checked at 1280 px and 390 px wide against the design file.
+- **6:05 PM:** GitHub Pages source switched from the branch (Jekyll) to GitHub Actions (done from Malachi's Mac). Custom domain unchanged.
+- **6:07 PM:** `astro-site` fast-forwarded into `main` (fea24f7). The workflow built and published the Coming soon page.
+- **6:15 PM:** checked live. DNS is right (four GitHub A records, no CAA record), but browsers show a certificate warning:
+  GitHub still has no HTTPS certificate for thebiggercanvas.com (the open item since Dec 18, when GitHub's DNS check still
+  saw the old Netlify address). Fix: Settings › Pages › Custom domain › Remove, then add `thebiggercanvas.com` again and
+  Save, wait for the certificate, then tick Enforce HTTPS.
