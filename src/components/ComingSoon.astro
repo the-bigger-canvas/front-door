@@ -1,0 +1,19 @@
+---
+/** The gold-framed "Coming soon" card. */
+import { site } from '../data/site';
+---
+<main class="page">
+  <div class="frame">
+    <p class="status breathe">{site.status}</p>
+    <h1>{site.titleLines[0]}<br />{site.titleLines[1]}</h1>
+  </div>
+  <p class="foot">{site.footer}</p>
+</main>
+
+<style>
+  .page { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: var(--page-pad); text-align: center; }
+  .frame { border: 1px solid var(--gold); padding: var(--frame-pad-y) var(--frame-pad-x); max-width: var(--frame-max); width: 100%; }
+  .status { margin: 0 0 28px; color: var(--gold); font-size: var(--eyebrow-size); font-weight: 600; letter-spacing: var(--eyebrow-track); text-transform: uppercase; }
+  h1 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: var(--size-title); line-height: 0.98; letter-spacing: -0.02em; }
+  .foot { margin: 32px 0 0; font-size: 14px; color: var(--text-muted); }
+</style>

@@ -1,0 +1,22 @@
+/*
+  Design tokens for thebiggercanvas.com: every color, font and spacing value lives here.
+  Taken from the approved design (Dec 27, 2026).
+*/
+:root {
+  --ink: #0b0c0f;
+  --paper: #f3efe6;
+  --gold: #c8a14b;
+  --gold-hover: #e3c77e;
+  --text-muted: #a29e94;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --size-title: clamp(48px, 9vw, 120px);
+  --eyebrow-size: 14px;
+  --eyebrow-track: 0.2em;
+
+  --frame-max: 1000px;
+  --frame-pad-y: clamp(48px, 9vw, 110px);
+  --frame-pad-x: clamp(24px, 8vw, 120px);
+  --page-pad: 48px 24px;
+}

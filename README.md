@@ -3,30 +3,54 @@
 The code behind **thebiggercanvas.com**.
 
 ## What's live
-- `index.html`: the holding page, up from Dec 18, 2026 until the new front page is designed.
-- GitHub Pages publishes it from the `main` branch. A push to `main` updates the live site.
-- `archive/` and `log/` are kept here but never published (see `_config.yml`).
 
-## The plan
-- **thebiggercanvas.com** is the public front page: what The Bigger Canvas is, public-facing stats, and the three legs, each routing to its own place: Malachi (malachicollins.org), Technically Enabled, and AfterHours Academy.
-- **Private apps** live on their own addresses behind sign-in that Malachi approves. FOCUS moves to focus.thebiggercanvas.com.
-- FOCUS's data stays on AWS and shares nothing with anything else.
+A single "Coming soon" page, from the design approved on Dec 27, 2026. The Bigger Canvas isn't registered yet, so the
+page never says "LLC". Nothing else goes on it until the real front page is designed.
+
+GitHub Pages publishes it from the `main` branch through GitHub Actions (`.github/workflows/deploy.yml`). A push to
+`main` updates the live site. GitHub Pages must be set to **Source: GitHub Actions** (Settings › Pages), with the custom
+domain `thebiggercanvas.com` and Enforce HTTPS. This repo stays public because free GitHub Pages needs a public repo.
+
+## How it's built
+
+- [Astro](https://astro.build) 7 with TypeScript. Static, no server.
+- `src/pages/index.astro`: the page. `src/pages/404.astro`: any other address shows the same card.
+- `src/layouts/Base.astro`: head tags and fonts. `src/components/ComingSoon.astro`: the gold-framed card.
+- `src/styles/tokens.css`: colors, fonts and spacing. `src/data/site.ts`: the words.
+- The "Coming soon" label breathes slowly; it stops when Reduce Motion is on.
+
+```bash
+npm install
+npm run dev        # http://localhost:4321
+npm run build      # type-check, then build into dist/
+```
+
+Needs Node 22.23.4 or newer.
+
+## Kept here, never published
+
+- `archive/mallys-home-solutions-2026-12-18/`: the Mally's Home Solutions page exactly as Netlify served it. Mally's is paused, not dead.
+- `archive/holding-page-2026-12-18/`: the Dec 18 holding page (also on the branch `backup/holding-page-2026-12-27`).
+- `log/hosting-log.md`: every swap on thebiggercanvas.com.
+- `log/dns-before-2026-12-18.md`: the DNS records from before the move off Netlify.
+
+Only `dist/` is published, so `archive/`, `log/` and this README never go live.
 
 ## Rule: codify the HTML
-Every live page comes from code in a repo. No more hand uploads. Every swap gets a row in `log/hosting-log.md`.
 
-## Folders
-- `archive/mallys-home-solutions-2026-12-18/`: the Mally's Home Solutions page exactly as Netlify served it. Mally's is paused, not dead.
-- `log/hosting-log.md`: every swap on thebiggercanvas.com.
-- `log/dns-before-2026-12-18.md`: the DNS records from before the move, for putting things back.
+Every live page comes from code in a repo. No hand uploads. Every swap gets a row in `log/hosting-log.md`.
 
 ## Steps taken
-- **Dec 18, 2026, 10:31 PM:** backed up the live Mally's page from Netlify (11,458,011 bytes, SHA-256 `73991db7062647cd7c90e1cc6f5346b3c701b96553a4906f871bde6201be88fb`) and wrote down the DNS.
-- **Dec 18, 2026, 11:05 PM:** made this repo and the holding page. Checked it at the test address: the page loads, and `archive/`, `log/` and this README are not published.
-- **Dec 18, 2026, 11:10 PM:** set GitHub Pages' custom domain to thebiggercanvas.com (`CNAME` file). Started the org's domain check on GitHub.
-- **Dec 18, 2026, 11:11 PM:** Malachi switched DNS to GitHub: four A records for `@` (`185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`), CNAME `www` to `the-bigger-canvas.github.io`, and TXT `_github-pages-challenge-the-bigger-canvas`. Checked on Google and Cloudflare DNS. Email, lead, te, tmp and kagglehackathon were left untouched.
-- **Dec 18, 2026, 11:14 PM:** the-bigger-canvas org verified thebiggercanvas.com on GitHub.
-- **Dec 18, 2026, 11:25 PM:** deleted the old Netlify app `gleeful-manatee-e5ff36`, owned by the Netlify login for mallyspropertymanagement@gmail.com, with Malachi's OK. It had no form submissions.
-- **Dec 18, 2026, 11:35 PM:** logged the night's work in FOCUS (the Hosting record, the front door record and the systems record), in the Dec 18 AI log (version 3, Sort › AI Log), and in Job history.
-- **Dec 18, 2026, 11:55 PM:** GitHub's DNS check came back unsuccessful ("Domain does not resolve to the GitHub Pages server"), though the records check out on Google and Cloudflare. Most likely GitHub's lookup still holds the old Netlify address from just before the switch; these records keep for 4 hours, so it should clear by about 3:15 AM. Pressed Check again. Malachi said yes to restarting the check (remove and re-add the domain, as GitHub's docs say for a domain added before a DNS change); the restart waits until the old answer has expired.
-- **Still open:** GitHub's HTTPS certificate. Once the check passes, turn on Enforce HTTPS. After that comes the design interview for the real front page (Dec 19).
+
+### Dec 18, 2026 (the move off Netlify)
+- **10:31 PM:** backed up the live Mally's page from Netlify (11,458,011 bytes, SHA-256 `73991db7062647cd7c90e1cc6f5346b3c701b96553a4906f871bde6201be88fb`) and wrote down the DNS.
+- **11:05 PM:** made this repo and the holding page.
+- **11:10 PM:** set GitHub Pages' custom domain to thebiggercanvas.com. Started the org's domain check on GitHub.
+- **11:11 PM:** Malachi switched DNS to GitHub: four A records for `@` (`185.199.108.153` to `185.199.111.153`), CNAME `www` to `the-bigger-canvas.github.io`, TXT `_github-pages-challenge-the-bigger-canvas`. Email, lead, te, tmp and kagglehackathon untouched.
+- **11:14 PM:** the-bigger-canvas org verified thebiggercanvas.com on GitHub.
+- **11:25 PM:** deleted the old Netlify app `gleeful-manatee-e5ff36`, with Malachi's OK.
+- **11:35 PM:** logged the night's work in FOCUS (Hosting record, front door record, systems record) and the Dec 18 AI log.
+
+### Dec 27, 2026 (Coming soon page, as code)
+- **3:45 PM ET:** saved the live holding page as the branch `backup/holding-page-2026-12-27` (4dd30bc) and in `archive/holding-page-2026-12-18/`.
+- **3:58 PM:** built the Astro project for the Coming soon page from the approved design. Type check: 0 errors. Checked at 1280 px and 390 px wide against the design file.
