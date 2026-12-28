@@ -11,6 +11,10 @@ GitHub Pages publishes it from the `main` branch through GitHub Actions (`.githu
 `main` updates the live site. GitHub Pages must be set to **Source: GitHub Actions** (Settings › Pages), with the custom
 domain `thebiggercanvas.com` and Enforce HTTPS. This repo stays public because free GitHub Pages needs a public repo.
 
+## Template
+
+This site is the template **Gold Frame**. A one-page holding page: a thin gold frame on a dark page, Fraunces and Inter. Its full description (look, colors, fonts, parts, motion, what to change to reuse it) is in the Template library: Bigger Canvas Drive › Sort › 6 · Runbooks › "Template library · websites and stores (Dec 27 2026).docx".
+
 ## How it's built
 
 - [Astro](https://astro.build) 7 with TypeScript. Static, no server.
